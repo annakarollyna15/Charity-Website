@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Allotment Community</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      background-color: #f4fdf4;
+      color: #333;
+    }
+
+    header {
+      background-color: #3c9a4d;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #2d6a39;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      padding: 1rem 1.5rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #4CAF50;
+    }
+
+    nav a.contact {
+      color: red;
+    }
+
+    .hero {
+      background-image: url('pictures/rectangle3.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-color: rgba(0, 0, 0, 0.5);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      max-width: 800px;
+      padding: 0 20px;
+    }
+
+    .hero-content h1 {
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: white;
+      margin-bottom: 1rem;
+    }
+
+    .hero-content span {
+      color: #81e291;
+    }
+
+    .hero-content p {
+      font-size: 1.1rem;
+      color: #f1f1f1;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    h2, h3 {
+      color: #2d6a39;
+      margin-bottom: 1rem;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+
+    .gallery img {
+      width: 300px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    ul {
+      padding-left: 1.5rem;
+    }
+
+    footer {
+      background-color: #3c9a4d;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav a {
+        padding: 0.75rem;
+        font-size: 0.9rem;
+      }
+
+      .hero-content h1 {
+        font-size: 1.8rem;
+      }
+
+      .hero-content p {
+        font-size: 1rem;
+      }
+
+      .gallery img {
+        width: 100%;
+        height: auto;
+      }
+
+      main {
+        padding: 1rem;
+        margin: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Allotment Committee Website</h1>
+    <p>Growing Together • Sharing Nature • Building Community</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="events.html">Event</a>
+    <a href="about_us.html">About Us</a>
+    <a href="#" class="contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to our <span>Allotment Community</span></h1>
+      <p>
+        Discover a vibrant space where gardening enthusiasts come together to cultivate, learn, and grow.
+        Our allotment is more than just plots of land—it’s a community rooted in shared passion and collaboration.
+      </p>
+    </div>
+  </section>
+
+  <main>
+    <h2>📢 Committee Announcement</h2>
+    <p><strong>On behalf of the Allotment Committee</strong>, we are pleased to welcome you to our community.</p>
+    <p>
+      We are excited to announce our upcoming Annual General Meeting (AGM), where we will review the achievements of the past year, 
+      discuss new initiatives, and plan the future of our allotment community. Your participation is vital to the success of our projects.
+    </p>
+
+    <h3>📷 Photo Gallery</h3>
+    <div class="gallery">
+      <img src="pictures/g1.jpg" alt="Allotment Garden">
+      <img src="pictures/g2.png" alt="Gardening Tools in Use">
+      <img src="pictures/g3.gif" alt="Gardening Animation">
+    </div>
+
+    <h3>🌿 Gardening Tips for Beginners</h3>
+    <ul>
+      <li>💧 Water your plants early in the morning or late in the evening.</li>
+      <li>🐛 Protect your plants from summer pests like aphids.</li>
+      <li>🍓 Harvest strawberries and other ripe fruits regularly.</li>
+      <li>🌿 Support growing tomato and bean plants with sticks.</li>
+      <li>🌻 Use pots or containers if you have limited space in your garden.</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>Contact us: seniors@allotment.org</p>
+    <p>© 2025 Senior Citizens Allotment Group</p>
+  </footer>
+
+</body>
+</html>

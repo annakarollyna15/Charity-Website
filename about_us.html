@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Allotment</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: white;
+      color: #333;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    header {
+      background-color: #3c9a4d;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #2d6a39;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      padding: 1rem 1.5rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #4CAF50;
+    }
+
+    nav a.contact {
+      color: red;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 1rem auto;
+      padding: 0.5rem;
+    }
+
+    .header {
+      position: relative;
+      height: 600px;
+    }
+
+    .header img.bg-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center bottom;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 1;
+    }
+
+    .title-banner {
+      position: absolute;
+      top: 420px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: white;
+      font-size: 34px;
+      font-weight: bold;
+      z-index: 3;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+    }
+
+    .card {
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      padding: 1.2rem 1.7rem;
+      margin-top: -150px;
+      position: relative;
+      z-index: 5;
+    }
+
+    .section {
+      margin-bottom: 1.5rem;
+    }
+
+    .section h2 {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .section img.icon {
+      width: 45px;
+      height: 50px;
+      object-fit: contain;
+    }
+
+    .section p, .section ul {
+      margin-left: 1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .section ul {
+      margin-top: 0.2rem;
+    }
+
+    .section ul li {
+      margin-bottom: 0.3rem;
+    }
+
+       footer {
+      background-color: #3c9a4d;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Allotment Committee Website</h1>
+    <p>Growing Together • Sharing Nature • Building Community</p>
+  </header>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="events.html">Event</a>
+    <a href="about_us.html">About Us</a>
+    <a href="#" class="contact">Contact</a>
+  </nav>
+
+  <div class="header">
+    <img src="pictures/g7.png" alt="Background" class="bg-img">
+    <div class="title-banner">ABOUT US 🌿</div>
+  </div>
+
+  <div class="container">
+    <div class="card">
+      <div class="section">
+        <h2>Our Story</h2>
+        <p>Established in 2010, the Margate Community Allotment Association was founded by a group of passionate local gardeners aiming to transform unused plots into vibrant green spaces. Over the years, we've cultivated not just fruits and vegetables, but also a strong sense of community and shared purpose.</p>
+      </div>
+
+      <div class="section">
+        <h2>Our Mission <img class="icon" src="pictures/g13.png" alt="icon"></h2>
+        <p>To promote sustainable gardening practices, foster community engagement, and provide educational opportunities for individuals of all ages and backgrounds in Margate.</p>
+      </div>
+
+      <div class="section">
+        <h2>Our Vision <img class="icon" src="pictures/g12.png" alt="icon"></h2>
+        <p>A thriving community where everyone has access to green spaces, the knowledge to grow their own food, and the opportunity to connect with nature and neighbors.</p>
+      </div>
+
+      <div class="section">
+        <h2>What We Do <img class="icon" src="pictures/g11.png" alt="icon"></h2>
+        <ul>
+          <li>Community Gardening: We manage and maintain allotment plots that are accessible to all members.</li>
+          <li>Workshops & Events: Regular sessions on composting, seasonal planting, and eco-friendly practices.</li>
+          <li>Youth Engagement: Programs designed to educate and involve younger generations in sustainable gardening.</li>
+          <li>Community Outreach: Collaborations with local schools and organizations to promote environmental awareness.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Meet our Volunteer Committee <img class="icon" src="pictures/g14.png" alt="icon"></h2>
+        <ul>
+          <li>Chairperson: Alex Green</li>
+          <li>Secretary: Jamie Bloom</li>
+          <li>Treasurer: Riley Fields</li>
+          <li>Events Coordinator: Taylor Moss</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Volunteer Opportunities </h2>
+        <p>We're always looking for enthusiastic volunteers! Whether it’s helping at events or working in the allotment, your support makes a big difference. Get in touch to get involved! Our dedicated committee ensures the smooth operation of the allotment and organizes events that bring our community together.</p>
+      </div>
+
+      <div class="section">
+        <h2>Get Involved <img class="icon" src="pictures/g15.png" alt="icon"></h2>
+        <p>Interested in joining our community? Whether you're a seasoned gardener or a curious beginner, there's a place for you here.</p>
+      </div>
+
+      <div class="section">
+        <h2>Contact us <img class="icon" src="pictures/g9.png" alt="icon"></h2>
+        <p>Email us at <a href="mailto:allotment@margate.com">allotment@margate.com</a> or visit our website at <a href="https://www.margateallotment.org" target="_blank">www.margateallotment.org</a> to learn more.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Contact us: seniors@allotment.org</p>
+    <p>© 2025 Senior Citizens Allotment Group</p>
+  </footer>
+</body>
+</html>

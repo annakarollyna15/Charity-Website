@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upcoming Events - Allotment</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    nav a.contact {
+      color: red;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fdf5e6;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #3c9a4d;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #2d6a39;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      padding: 1rem 1.5rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #4CAF50;
+    }
+
+    nav a.active {
+      background-color: #1b4723;
+    }
+
+    .content {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+
+    .cream-card {
+      background-color: #fdf5e6;
+      border-radius: 10px;
+      padding: 2rem;
+    }
+
+    .announcement {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 3rem;
+    }
+
+    .announcement .text {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    .announcement .images {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      flex: 1;
+      min-width: 250px;
+    }
+
+    .announcement img {
+      width: 85%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .events {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .events-title {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #000;
+      margin-bottom: 1.2rem;
+    }
+
+    .event {
+      display: flex;
+      flex-wrap: wrap;
+      border-radius: 10px;
+      padding: 1rem;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .event .details, .event .photo {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    .event img {
+      width: 85%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .event h3 {
+      color: #d85f45;
+      margin-bottom: 0.5rem;
+    }
+
+    .divider {
+      height: 2px;
+      background-color: #000;
+      margin: 1% 0;
+      width: 20%;
+    }
+
+    footer {
+      background-color: #3c9a4d;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 768px) {
+      .announcement,
+      .event {
+        flex-direction: column;
+      }
+
+      .announcement img,
+      .event img {
+        width: 100%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Allotment Committee Website</h1>
+    <p>Growing Together • Sharing Nature • Building Community</p>
+  </header>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="events.html" class="active">Events</a>
+    <a href="about_us.html">About Us</a>
+    <a href="#" class="contact">Contact</a>
+  </nav>
+
+  <div class="content">
+    <div class="cream-card">
+      <div class="announcement">
+        <div class="text">
+          <h2>📢 On behalf of the Allotment Committee, we are pleased to welcome you to our community.</h2>
+          <p>We are excited to announce our upcoming Annual General Meeting (AGM), where we will review achievements of the past year, discuss new initiatives, and plan for the future. Your participation is vital to the success of our projects.</p>
+        </div>
+        <div class="images">
+          <img src="pictures/g6.jpeg" alt="Members Gathering">
+        </div>
+      </div>
+
+      <h2 class="events-title">Upcoming Events</h2>
+
+      <div class="events">
+        <div class="event">
+          <div class="details">
+            <h3>🌸 Spring Planting Day:</h3>
+            <ul>
+              <li><strong>Date:</strong> March 12, 2024</li>
+              <li><strong>Time:</strong> 10:00 AM</li>
+              <li><strong>Location:</strong> Allotment Grounds</li>
+              <li><strong>Description:</strong> Join us for a day of planting flowers, vegetables, and herbs with fellow community members.</li>
+            </ul>
+          </div>
+          <div class="photo">
+            <img src="pictures/g5.jpeg" alt="Spring Planting Day">
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="event">
+          <div class="details">
+            <h3>🔥 Summer BBQ:</h3>
+            <ul>
+              <li><strong>Date:</strong> July 5, 2024</li>
+              <li><strong>Time:</strong> 4:00 PM</li>
+              <li><strong>Location:</strong> Allotment Grounds</li>
+              <li><strong>Description:</strong> Enjoy grilled food, drinks, and games. Perfect opportunity to relax and connect with others.</li>
+            </ul>
+          </div>
+          <div class="photo">
+            <img src="pictures/g4.jpeg" alt="Summer BBQ">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Contact us: seniors@allotment.org</p>
+    <p>© 2025 Senior Citizens Allotment Group</p>
+  </footer>
+</body>
+</html>
